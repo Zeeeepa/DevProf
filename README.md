@@ -1,5 +1,5 @@
 <!--
-  pr1m8 / pr1m8 — Profile README
+  DevProf / DevProf — Profile README
   Theme: Hacker Purple (+ Neon Green accent)
   Keep the palette tight and consistent across images/cards.
 -->
